@@ -18,5 +18,6 @@ workflows:
           mkdir -p Payload
           cp -R build/Build/Products/Release-iphoneos/AIAPIQuota.app Payload/
           zip -r AIAPIQuota.ipa Payload
+          zip AIAPIQuota-ipa.zip AIAPIQuota.ipa
     artifacts:
-      - AIAPIQuota.ipa
+      - AIAPIQuota-ipa.zip
